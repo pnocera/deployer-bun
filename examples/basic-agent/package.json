@@ -1,0 +1,20 @@
+{
+  "name": "mastra-bun-example-basic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "node .mastra/output/index.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "pnocera/deployer-bun": "file:../..",
+    "@ai-sdk/openai": "latest"
+  },
+  "devDependencies": {
+    "mastra": "latest",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "pnocera/deployer-bun",
+  "version": "0.1.0",
+  "description": "Bun single executable deployer for Mastra applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "pnpm run clean && pnpm run build"
+  },
+  "keywords": [
+    "mastra",
+    "deployer",
+    "bun",
+    "executable",
+    "standalone"
+  ],
+  "author": "Mastra Team",
+  "license": "MIT",
+  "peerDependencies": {
+    "@mastra/core": ">=0.1.0",
+    "@mastra/deployer": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
