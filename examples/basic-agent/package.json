@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@mastra/core": "latest",
-    "pnocera/deployer-bun": "file:../..",
+    "@pnocera/deployer-bun": "file:../..",
     "@ai-sdk/openai": "latest"
   },
   "devDependencies": {

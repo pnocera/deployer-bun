@@ -1,4 +1,4 @@
-# pnocera/deployer-bun
+# @pnocera/deployer-bun
 
 Bun single executable deployer for Mastra applications. This deployer allows you to compile your Mastra project into a standalone executable using Bun's `--compile` flag.
 
@@ -14,7 +14,7 @@ Bun single executable deployer for Mastra applications. This deployer allows you
 ## Installation
 
 ```bash
-pnpm add pnocera/deployer-bun
+pnpm add @pnocera/deployer-bun
 ```
 
 ## Prerequisites
@@ -29,7 +29,7 @@ pnpm add pnocera/deployer-bun
 
 ```typescript
 import { Mastra } from '@mastra/core';
-import { BunDeployer } from 'pnocera/deployer-bun';
+import { BunDeployer } from '@pnocera/deployer-bun';
 
 const mastra = new Mastra({
   // ... your configuration
@@ -179,7 +179,7 @@ new BunDeployer({ verbose: true })
 ```typescript
 // src/mastra/index.ts
 import { Mastra } from '@mastra/core';
-import { BunDeployer } from 'pnocera/deployer-bun';
+import { BunDeployer } from '@pnocera/deployer-bun';
 
 export const mastra = new Mastra({
   agents: {

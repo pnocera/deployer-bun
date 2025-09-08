@@ -1,5 +1,5 @@
 import { Mastra } from '@mastra/core';
-import { BunDeployer } from 'pnocera/deployer-bun';
+import { BunDeployer } from '@pnocera/deployer-bun';
 import { Agent } from '@mastra/core/agent';
 import { openai } from '@ai-sdk/openai';
 
